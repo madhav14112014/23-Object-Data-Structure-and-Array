@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Array Methods in JS</title>
+    </head>
+    <body>
+        <h1>Array Methods in JS</h1>
+        <p id="result"></p>
+        <p id="result2"></p>
+        <p id="result3"></p>
+        <p id="result4"></p>
+        <p id="result5"></p>
+        <p id="result6"></p>
+        <script>
+            var cars = ["BMW", "Volvo", "Saab", "Ford"];
+            document.getElementById("result").innerHTML = cars;
+            document.getElementById("result2").innerHTML = cars.join(" * ");
+            cars.pop();
+            document.getElementById("result3").innerHTML = cars;
+            document.getElementById("result4").innerHTML = cars.length;
+            cars.push("Toyota");
+            document.getElementById("result5").innerHTML = cars;
+            document.getElementById("result6").innerHTML = cars.sort();
+        </script>
+    </body>
+</html>

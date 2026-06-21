@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Methods of Array JS</title>
+    </head>
+    <body>
+        <h1>Methods of Array JS</h1>
+        <p id="result"></p>
+        <p id="result2"></p>
+        <p id="result3"></p>
+        <script>
+            var cars = ["BMW", "Volvo", "Saab", "Ford"];
+            document.getElementById("result").innerHTML = cars;
+            document.getElementById("result2").innerHTML = cars.join(" * ");
+            cars.pop();
+            document.getElementById("result3").innerHTML = cars;
+        </script>
+    </body>
+</html>

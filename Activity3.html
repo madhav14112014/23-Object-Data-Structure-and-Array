@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Callstack in JS</title>
+    </head>
+    <body>
+        <h1>Callstack in JS</h1>
+        <p id="result"></p>
+        <script>
+             function third(){
+                document.getElementById("result").innerHTML = "Third Function";
+            }
+                function second(){
+                third();
+               // document.getElementById("result").innerHTML = "Second Function";
+            }
+            function first(){
+                second();
+               // document.getElementById("result").innerHTML = "First Function";
+            }
+        
+           
+            first();
+        </script>
+</html>
